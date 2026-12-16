@@ -39,7 +39,7 @@ The prompt asks for JSON with a `source` field (`BC1`, `BC3` or `PENDING`). Beca
 | v3 | length rule: "at most 2 sentences, counting the Reason sentence" | 5 (25) | **25/25** | 25/25 | **5/25** ⬇ | all pass |
 | v4 | start with "Cost centre – Report line:" | 5 (25) | 25/25 | 25/25 | **25/25** | all pass |
 
-Raw output for v1, v3 and v4 is in `results/`. The v2 raw file was not kept; its scores come from the checker's console output at the time.
+Raw output for every version is in `results/` (`run_v*.jsonl`), with the checker results alongside (`checks_v*.csv`).
 
 What the iterations showed:
 - **v1 had a contradiction in the prompt.** It asked for 1–2 sentences and also for a final "Reason: pending ..." sentence, so the model could not tell whether that sentence counted. I decided that it counts, and v3 states this explicitly.

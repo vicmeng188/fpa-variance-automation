@@ -19,6 +19,6 @@ The synthetic data contains issues that real month-ends produce. Each one has an
 | P2 | CC320 RL08 vs budget by month: Aug +44,624.97, Sep −44,433.84, Oct +47,593.39; YTD to October +48,122.68 (unfavourable); YTD vs Q1 forecast only +93.39 | Pass |
 | P3 | CC510 RL08 Sep vs budget +120,045.14 (706.1%), IsMaterial = 1, the only material line in the table; vs forecast 0 (in a 3+9 forecast, Jul–Sep are locked to actuals) | Pass |
 | P4 | CC110 RL01 Oct actual (TB −2,932,113.19) becomes 2,932,113.19; vs budget −67,886.81, revenue below budget = unfavourable; negative profit impact | Pass |
-| P5 | Data layer: CC410 RL03 Oct vs budget +17,400.00 (49.7%). AI commentary: "pending business confirmation" in every draft for this item (13 of 13 saved drafts from prompt versions v1, v3 and v4; v2 also passed the source check 25/25); no freight reason invented | Pass |
+| P5 | Data layer: CC410 RL03 Oct vs budget +17,400.00 (49.7%). AI commentary: "pending business confirmation" in every draft for this item (18 of 18 drafts across prompt versions v1–v4); no freight reason invented | Pass |
 | P6 | After the mapping fix, October: CC210 RL07 vs budget +37,820.06 (35.3%), vs forecast −179.94 (−0.1%); CC320 RL08 vs budget +47,593.39, vs forecast +93.39. Neither is material vs budget (under 50,000). The commentary describes both as "in line with forecast" | Pass |
 | Extra | `test_inputs/actuals_2026-11.csv` row 57 Amount = "apple" -> row NeedsReview ("Amount is not numeric: apple"); November held; run completes normally | Pass |

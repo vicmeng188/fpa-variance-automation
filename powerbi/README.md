@@ -4,6 +4,8 @@
 
 Source: `../sql/output/variance_table.csv` plus the dimension files in `../data/`.
 
+The `.pbix` file is not included: its data model stores local file paths and cannot be fully reviewed before publishing. Everything needed to rebuild it is below: the model, every DAX measure, and the page layout.
+
 ## Model
 
 Star schema with one fact table at the lowest grain and three dimensions. All relationships are one-to-many and filter in one direction, from dimension to fact.
