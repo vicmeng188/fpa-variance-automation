@@ -1,0 +1,7 @@
+PostingDate,DocumentNo,Period,CostCentre,Account,Amount,Description
+2026-08-31,JE-26080412,2026-08,CC320,6310,45000.0,"Accrual - TGA submission consulting (Aug work, invoice not received)"
+2026-09-01,JE-26090003,2026-09,CC320,6310,-45000.0,Reversal of Aug accrual JE-26080412
+2026-10-14,AP-INV-77815,2026-10,CC320,6310,47500.0,RegPath Consulting invoice 2208 - TGA submission (Aug work)
+2026-09-22,AP-INV-77302,2026-09,CC510,6300,120000.0,Legal fees - patent dispute settlement (one-off)
+2026-10-09,AP-INV-77711,2026-10,CC210,6230,38000.0,HCP digital education campaign - Oct
+2026-10-27,AP-INV-77920,2026-10,CC410,5010,52400.0,Freight inwards - October consolidated invoice

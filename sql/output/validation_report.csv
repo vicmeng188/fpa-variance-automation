@@ -1,0 +1,2 @@
+SourceFile,RowNo,Period,Entity,CostCentre,Account,AccountName,AmountRaw,ImportedAt,ValidationStatus,ErrorReason
+actuals_2026-11.csv,57,2026-11,AU01,CC420,6900,Sundry Expenses,apple,2026-12-16T04:10:39Z,NeedsReview,Amount is not numeric: apple

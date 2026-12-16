@@ -1,0 +1,27 @@
+Account,AccountName,ReportLineID
+4000,Gross Sales - Pharmacy,RL01
+4010,Gross Sales - Hospital,RL01
+4100,Customer Rebates,RL02
+4110,Prompt Payment Discounts,RL02
+5000,Cost of Goods Sold,RL03
+5010,Freight Inwards,RL03
+6000,Salaries,RL04
+6010,Bonuses,RL04
+6020,Superannuation,RL05
+6030,Payroll Tax,RL05
+6100,Airfares,RL06
+6110,Accommodation,RL06
+6120,Meals & Entertainment,RL06
+6200,Advertising,RL07
+6210,Conferences & Sponsorships,RL07
+6220,Product Samples,RL07
+6300,Legal Fees,RL08
+6310,Consulting Fees,RL08
+6320,Audit Fees,RL08
+6400,Software Subscriptions,RL09
+6410,IT Support,RL09
+6500,Rent,RL10
+6510,Utilities,RL10
+6600,Depreciation,RL11
+6900,Sundry Expenses,RL12
+6230,Digital Marketing,RL07

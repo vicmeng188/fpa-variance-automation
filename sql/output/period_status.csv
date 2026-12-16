@@ -1,0 +1,6 @@
+Period,RowsLoaded,RowsNeedingReview,PeriodStatus
+2026-07,79,0,Publishable
+2026-08,79,0,Publishable
+2026-09,79,0,Publishable
+2026-10,80,0,Publishable
+2026-11,80,1,NeedsReview

@@ -1,0 +1,6 @@
+ItemID,Period,CostCentre,CostCentreName,Department,ReportLine,LineType,Actual,Budget,VarVsBudget,VarVsBudgetPct,VsBudget,Forecast,VarVsForecast,VarVsForecastPct,VsForecast
+V1,2026-10,CC110,Pharmacy Sales,Sales,Gross Sales,Revenue,"2,932,113.19","3,000,000.00","-67,886.81",-2.3%,Unfavourable,"3,000,000.00","-67,886.81",-2.3%,Unfavourable
+V2,2026-10,CC320,Regulatory Affairs,Medical Affairs,Professional Fees,Opex,"66,593.39","19,000.00","+47,593.39",+250.5%,Unfavourable,"66,500.00",+93.39,+0.1%,Unfavourable
+V3,2026-10,CC210,Brand Marketing,Marketing,Marketing & Promotion,Opex,"144,820.06","107,000.00","+37,820.06",+35.3%,Unfavourable,"145,000.00",-179.94,-0.1%,Favourable
+V4,2026-10,CC120,Hospital Sales,Sales,Gross Sales,Revenue,"1,426,865.24","1,400,000.00","+26,865.24",+1.9%,Favourable,"1,400,000.00","+26,865.24",+1.9%,Favourable
+V5,2026-10,CC410,Warehouse & Logistics,Supply Chain,Cost of Goods Sold,COGS,"52,400.00","35,000.00","+17,400.00",+49.7%,Unfavourable,"35,000.00","+17,400.00",+49.7%,Unfavourable

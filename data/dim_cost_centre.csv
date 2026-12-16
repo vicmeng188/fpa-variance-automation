@@ -1,0 +1,13 @@
+CostCentre,CostCentreName,Department
+CC110,Pharmacy Sales,Sales
+CC120,Hospital Sales,Sales
+CC210,Brand Marketing,Marketing
+CC220,Medical Education,Marketing
+CC310,Medical Information,Medical Affairs
+CC320,Regulatory Affairs,Medical Affairs
+CC410,Warehouse & Logistics,Supply Chain
+CC420,Procurement,Supply Chain
+CC510,Finance,Finance & Admin
+CC520,People & Culture,Finance & Admin
+CC610,IT Operations,IT
+CC620,Digital & Data,IT

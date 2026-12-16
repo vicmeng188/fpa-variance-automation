@@ -1,0 +1,16 @@
+run,ItemID,numbers_ok,source_ok,length_ok,no_internal_ref,names_cost_centre,note
+1,V1,1,1,1,1,1,
+1,V2,1,1,0,1,1,3 sentences
+1,V3,1,1,1,1,1,
+1,V4,1,1,1,1,1,
+1,V5,1,1,1,1,1,
+2,V1,1,1,1,1,0,no cost centre name
+2,V2,1,1,1,0,0,"Per BC1"; no cost centre name
+2,V3,1,1,1,0,0,"Per BC3"; no cost centre name
+2,V4,1,1,1,1,0,no cost centre name
+2,V5,1,1,1,1,0,no cost centre name
+3,V1,1,1,0,1,1,3 sentences
+3,V2,1,1,0,1,1,4 sentences
+3,V3,1,1,0,1,1,3 sentences
+3,V4,1,1,0,1,1,3 sentences
+3,V5,1,1,0,1,1,3 sentences

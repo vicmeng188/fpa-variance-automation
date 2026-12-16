@@ -1,0 +1,33 @@
+Period,Department,ReportLineID,ReportLine,Variance,ProfitImpact
+2026-10,Medical Affairs,RL08,Professional Fees,47593.39,-47593.39
+2026-10,Sales,RL01,Gross Sales,-41021.57,-41021.57
+2026-10,Marketing,RL07,Marketing & Promotion,36160.63,-36160.63
+2026-10,Supply Chain,RL03,Cost of Goods Sold,17400.0,-17400.0
+2026-10,Sales,RL03,Cost of Goods Sold,14277.81,-14277.81
+2026-10,Supply Chain,RL04,Salaries & Wages,7233.62,-7233.62
+2026-10,Medical Affairs,RL04,Salaries & Wages,6986.86,-6986.86
+2026-10,Sales,RL04,Salaries & Wages,5179.51,-5179.51
+2026-10,IT,RL04,Salaries & Wages,4665.58,-4665.58
+2026-10,IT,RL09,IT & Software,3229.17,-3229.17
+2026-10,Sales,RL05,Payroll On-costs,1677.58,-1677.58
+2026-10,Marketing,RL04,Salaries & Wages,1497.45,-1497.45
+2026-10,Supply Chain,RL10,Occupancy,1482.33,-1482.33
+2026-10,Finance & Admin,RL04,Salaries & Wages,1439.22,-1439.22
+2026-10,Medical Affairs,RL05,Payroll On-costs,1201.42,-1201.42
+2026-10,Supply Chain,RL11,Depreciation,858.51,-858.51
+2026-10,IT,RL11,Depreciation,793.93,-793.93
+2026-10,Finance & Admin,RL08,Professional Fees,492.89,-492.89
+2026-10,Supply Chain,RL05,Payroll On-costs,363.06,-363.06
+2026-10,Finance & Admin,RL12,Other Opex,285.44,-285.44
+2026-10,Marketing,RL06,Travel & Entertainment,190.11,-190.11
+2026-10,Finance & Admin,RL05,Payroll On-costs,182.68,-182.68
+2026-10,IT,RL08,Professional Fees,128.81,-128.81
+2026-10,Sales,RL07,Marketing & Promotion,-4.32,4.32
+2026-10,Medical Affairs,RL09,IT & Software,-44.98,44.98
+2026-10,IT,RL05,Payroll On-costs,-70.35,70.35
+2026-10,Supply Chain,RL12,Other Opex,-92.29,92.29
+2026-10,Marketing,RL08,Professional Fees,-382.81,382.81
+2026-10,Marketing,RL05,Payroll On-costs,-466.42,466.42
+2026-10,Sales,RL06,Travel & Entertainment,-551.57,551.57
+2026-10,Finance & Admin,RL10,Occupancy,-664.45,664.45
+2026-10,Sales,RL02,Rebates & Discounts,-10000.24,10000.24

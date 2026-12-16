@@ -1,0 +1,13 @@
+ReportLineID,ReportLine,Section,SortOrder,Sign
+RL01,Gross Sales,Revenue,10,+1
+RL02,Rebates & Discounts,Revenue,20,-1
+RL03,Cost of Goods Sold,COGS,30,-1
+RL04,Salaries & Wages,Opex,40,-1
+RL05,Payroll On-costs,Opex,50,-1
+RL06,Travel & Entertainment,Opex,60,-1
+RL07,Marketing & Promotion,Opex,70,-1
+RL08,Professional Fees,Opex,80,-1
+RL09,IT & Software,Opex,90,-1
+RL10,Occupancy,Opex,100,-1
+RL11,Depreciation,Opex,110,-1
+RL12,Other Opex,Opex,120,-1
